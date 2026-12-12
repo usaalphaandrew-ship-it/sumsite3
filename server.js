@@ -123,11 +123,11 @@ const server = http.createServer(async (req, res) => {
       if (action === 'create') {
         const applicantPayload = JSON.stringify({
           externalUserId: userId,
-          sourceKey: "aiedutech.site",
+          sourceKey: "aiedutech.host",
           metadata: [
-            { key: "Source", value: "aiedutech.site" },
-            { key: "InitiatedFrom", value: "https://aiedutech.site/verifyss.html" },
-            { key: "Domain", value: "aiedutech.site" },
+            { key: "Source", value: "aiedutech.host" },
+            { key: "InitiatedFrom", value: "https://aiedutech.host/verifyss.html" },
+            { key: "Domain", value: "aiedutech.host" },
             { key: "Level", value: levelName }
           ]
         });

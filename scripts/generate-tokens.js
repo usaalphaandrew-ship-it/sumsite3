@@ -74,11 +74,11 @@ async function generateSingleSession(envName, appToken, secret, levelName, level
   // 1. Create applicant with site origin tracking
   const applicantPayload = JSON.stringify({
     externalUserId: userId,
-    sourceKey: "aiedutech.site",
+    sourceKey: "aiedutech.host",
     metadata: [
-      { key: "Source", value: "aiedutech.site" },
-      { key: "InitiatedFrom", value: "https://aiedutech.site/verifyss.html" },
-      { key: "Domain", value: "aiedutech.site" },
+      { key: "Source", value: "aiedutech.host" },
+      { key: "InitiatedFrom", value: "https://aiedutech.host/verifyss.html" },
+      { key: "Domain", value: "aiedutech.host" },
       { key: "Level", value: levelName },
       { key: "Environment", value: envName }
     ]
