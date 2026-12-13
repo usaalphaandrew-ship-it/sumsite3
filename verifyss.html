@@ -720,17 +720,8 @@
       </div>
 
       <div class="level-grid" id="level-grid">
-        <!-- Level Option 1: learner-liveness-check -->
-        <div class="level-card selected" onclick="selectLevel('learner-liveness-check')" data-level="learner-liveness-check">
-          <div class="level-card-top">
-            <span class="level-name">learner-liveness-check</span>
-          </div>
-          <div class="level-desc">Learner 3D biometric face liveness check (active camera scan).</div>
-          <div class="level-quota" id="quota-learner-liveness-check">- ready</div>
-        </div>
-
-        <!-- Level Option 2: id-and-liveness -->
-        <div class="level-card" onclick="selectLevel('id-and-liveness')" data-level="id-and-liveness">
+        <!-- Level Option 1: id-and-liveness -->
+        <div class="level-card selected" onclick="selectLevel('id-and-liveness')" data-level="id-and-liveness">
           <div class="level-card-top">
             <span class="level-name">id-and-liveness</span>
           </div>
@@ -738,7 +729,7 @@
           <div class="level-quota" id="quota-id-and-liveness">- ready</div>
         </div>
 
-        <!-- Level Option 3: idv-and-phone-verification -->
+        <!-- Level Option 2: idv-and-phone-verification -->
         <div class="level-card" onclick="selectLevel('idv-and-phone-verification')" data-level="idv-and-phone-verification">
           <div class="level-card-top">
             <span class="level-name">idv-and-phone-verification</span>
@@ -747,7 +738,7 @@
           <div class="level-quota" id="quota-idv-and-phone-verification">- ready</div>
         </div>
 
-        <!-- Level Option 4: id-only -->
+        <!-- Level Option 3: id-only -->
         <div class="level-card" onclick="selectLevel('id-only')" data-level="id-only">
           <div class="level-card-top">
             <span class="level-name">id-only</span>
@@ -853,7 +844,7 @@
     const HISTORY_KEY   = "sumsub_session_history_v1";
 
     let currentEnv = "sandbox"; // 'sandbox' | 'production'
-    let currentLevel = "learner-liveness-check";
+    let currentLevel = "id-and-liveness";
     let is16by9 = true;
     let cloudSessions = [];
     let activeSession = null;
@@ -968,7 +959,7 @@
     // ─── Update UI with Available Fresh Counts ───
     function updatePoolUI() {
       const consumed = getConsumedSessionIds();
-      const levels = ['learner-liveness-check', 'id-and-liveness', 'idv-and-phone-verification', 'id-only'];
+      const levels = ['id-and-liveness', 'idv-and-phone-verification', 'id-only'];
 
       let currentLevelAvailableCount = 0;
       let totalEnvAvailableCount = 0;
